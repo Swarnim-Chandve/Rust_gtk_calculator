@@ -1,0 +1,8 @@
+[package]
+name = "gtk_playground"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+gtk = { version = "0.8", package = "gtk4" }
